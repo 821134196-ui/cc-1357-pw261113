@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pfdb"
+version = "1.0.0"
+description = "Local embedded database with time partitioning, foreign keys, journaled transactions and transparent archive migration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "pfdb" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["pfdb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.unittest]
+# Tests are plain unittest.TestCase modules; run with:
+#   python3 -m unittest discover -s tests -p 'test_*.py' -v

@@ -1,0 +1,414 @@
+{
+  "seed": 20261205,
+  "strategies": {
+    "pointwise": {
+      "metrics": {
+        "strategy": "pointwise",
+        "task_id": "cmp-pointwise",
+        "candidate_partitions": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "by_partition": {
+          "2026-01": {
+            "state": "archived-pointwise",
+            "shards": [
+              {
+                "role": "retained",
+                "dir": "data/events/_retained/2026-01",
+                "file_count": 1,
+                "records": 78,
+                "files": [
+                  {
+                    "file": "ret-tx0000000006-0.jsonl",
+                    "records": 78
+                  }
+                ]
+              },
+              {
+                "role": "archive",
+                "dir": "archive/cmp/events/2026-01",
+                "file_count": 1,
+                "records": 122,
+                "files": [
+                  {
+                    "file": "arc-tx0000000006-0.jsonl",
+                    "records": 122
+                  }
+                ]
+              }
+            ]
+          },
+          "2026-02": {
+            "state": "archived-pointwise",
+            "shards": [
+              {
+                "role": "retained",
+                "dir": "data/events/_retained/2026-02",
+                "file_count": 1,
+                "records": 81,
+                "files": [
+                  {
+                    "file": "ret-tx0000000008-0.jsonl",
+                    "records": 81
+                  }
+                ]
+              },
+              {
+                "role": "archive",
+                "dir": "archive/cmp/events/2026-02",
+                "file_count": 1,
+                "records": 119,
+                "files": [
+                  {
+                    "file": "arc-tx0000000008-0.jsonl",
+                    "records": 119
+                  }
+                ]
+              }
+            ]
+          },
+          "2026-03": {
+            "state": "archived-pointwise",
+            "shards": [
+              {
+                "role": "retained",
+                "dir": "data/events/_retained/2026-03",
+                "file_count": 1,
+                "records": 83,
+                "files": [
+                  {
+                    "file": "ret-tx0000000010-0.jsonl",
+                    "records": 83
+                  }
+                ]
+              },
+              {
+                "role": "archive",
+                "dir": "archive/cmp/events/2026-03",
+                "file_count": 1,
+                "records": 117,
+                "files": [
+                  {
+                    "file": "arc-tx0000000010-0.jsonl",
+                    "records": 117
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "retained_rows": 242,
+        "retained_files": 3,
+        "archive_rows": 358,
+        "archive_live_files": 3,
+        "hot_window_rows": 0,
+        "hot_window_files": 0,
+        "archive_records_per_file": [
+          122,
+          119,
+          117
+        ],
+        "retained_records_per_file": [
+          78,
+          81,
+          83
+        ],
+        "archive_rows_per_file_stats": {
+          "min": 117,
+          "avg": 119.33,
+          "max": 122,
+          "tiny_files_lt20_rows": 0
+        },
+        "archive_physical_files_on_disk": 3,
+        "archive_physical_bytes": 42186,
+        "archive_physical_rows_on_disk": 358,
+        "retained_physical_files_on_disk": 3,
+        "retained_physical_bytes": 28430,
+        "fragmentation_index": 1.5,
+        "small_file_ratio": 0.0,
+        "pre_archive_snapshot_still_readable": true,
+        "pre_archive_snapshot_old_window_intact": true,
+        "archive_report": {
+          "task_id": "cmp-pointwise",
+          "strategy": "pointwise",
+          "status": "completed",
+          "partitions": [
+            "2026-01",
+            "2026-02",
+            "2026-03"
+          ],
+          "per_partition": {
+            "2026-01": {
+              "archive": {
+                "pid": "2026-01",
+                "total_rows": 200,
+                "kept_rows": 78,
+                "moved_rows": 122
+              },
+              "reconcile": {
+                "pid": "2026-01",
+                "changed": false,
+                "drift_rows": 0
+              }
+            },
+            "2026-02": {
+              "archive": {
+                "pid": "2026-02",
+                "total_rows": 200,
+                "kept_rows": 81,
+                "moved_rows": 119
+              },
+              "reconcile": {
+                "pid": "2026-02",
+                "changed": false,
+                "drift_rows": 0
+              }
+            },
+            "2026-03": {
+              "archive": {
+                "pid": "2026-03",
+                "total_rows": 200,
+                "kept_rows": 83,
+                "moved_rows": 117
+              },
+              "reconcile": {
+                "pid": "2026-03",
+                "changed": false,
+                "drift_rows": 0
+              }
+            }
+          },
+          "txids": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "resumed": false
+        },
+        "scenario": {
+          "n_events": 1200,
+          "n_comments": 480,
+          "old_window_rows": 600,
+          "old_referenced_count": 242
+        }
+      },
+      "visibility": {
+        "post_archive_signature_match": true,
+        "post_archive_count": 1200,
+        "reopen_signature_match": true,
+        "reopen_count": 1200,
+        "per_partition_match": true,
+        "per_partition": {
+          "2026-01": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          },
+          "2026-02": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          },
+          "2026-03": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          }
+        },
+        "comment_count": 480,
+        "fk_join_count": 480,
+        "fk_join_all_resolved": true,
+        "point_lookup_missing": [],
+        "all_visible": true
+      }
+    },
+    "coarse": {
+      "metrics": {
+        "strategy": "coarse",
+        "task_id": "cmp-coarse",
+        "candidate_partitions": [
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "by_partition": {
+          "2026-01": {
+            "state": "archived-coarse",
+            "shards": [
+              {
+                "role": "archive",
+                "dir": "archive/cmp/events/2026-01",
+                "file_count": 1,
+                "records": 200,
+                "files": [
+                  {
+                    "file": "seg-tx0000000003-0.jsonl",
+                    "records": 200
+                  }
+                ]
+              }
+            ]
+          },
+          "2026-02": {
+            "state": "live",
+            "shards": [
+              {
+                "role": "hot",
+                "dir": "data/events/partitions/2026-02",
+                "file_count": 1,
+                "records": 200,
+                "files": [
+                  {
+                    "file": "seg-tx0000000003-1.jsonl",
+                    "records": 200
+                  }
+                ]
+              }
+            ]
+          },
+          "2026-03": {
+            "state": "live",
+            "shards": [
+              {
+                "role": "hot",
+                "dir": "data/events/partitions/2026-03",
+                "file_count": 1,
+                "records": 200,
+                "files": [
+                  {
+                    "file": "seg-tx0000000003-2.jsonl",
+                    "records": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "retained_rows": 0,
+        "retained_files": 0,
+        "archive_rows": 200,
+        "archive_live_files": 1,
+        "hot_window_rows": 400,
+        "hot_window_files": 2,
+        "archive_records_per_file": [
+          200
+        ],
+        "retained_records_per_file": [],
+        "archive_rows_per_file_stats": {
+          "min": 200,
+          "avg": 200.0,
+          "max": 200,
+          "tiny_files_lt20_rows": 0
+        },
+        "archive_physical_files_on_disk": 1,
+        "archive_physical_bytes": 23256,
+        "archive_physical_rows_on_disk": 200,
+        "retained_physical_files_on_disk": 0,
+        "retained_physical_bytes": 0,
+        "fragmentation_index": 1.0,
+        "small_file_ratio": 0.0,
+        "pre_archive_snapshot_still_readable": true,
+        "pre_archive_snapshot_old_window_intact": true,
+        "archive_report": {
+          "task_id": "cmp-coarse",
+          "strategy": "coarse",
+          "status": "completed",
+          "partitions": [
+            "2026-01",
+            "2026-02",
+            "2026-03"
+          ],
+          "per_partition": {
+            "2026-01": {
+              "coarse": {
+                "pid": "2026-01",
+                "files": 1,
+                "records": 200
+              }
+            },
+            "2026-02": {
+              "coarse": {
+                "pid": "2026-02",
+                "kept_whole": true
+              }
+            },
+            "2026-03": {
+              "coarse": {
+                "pid": "2026-03",
+                "kept_whole": true
+              }
+            }
+          },
+          "txids": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "resumed": false
+        },
+        "scenario": {
+          "n_events": 1200,
+          "n_comments": 480,
+          "old_window_rows": 600,
+          "old_referenced_count": 242
+        }
+      },
+      "visibility": {
+        "post_archive_signature_match": true,
+        "post_archive_count": 1200,
+        "reopen_signature_match": true,
+        "reopen_count": 1200,
+        "per_partition_match": true,
+        "per_partition": {
+          "2026-01": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          },
+          "2026-02": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          },
+          "2026-03": {
+            "expected": 200,
+            "actual": 200,
+            "match": true
+          }
+        },
+        "comment_count": 480,
+        "fk_join_count": 480,
+        "fk_join_all_resolved": true,
+        "point_lookup_missing": [],
+        "all_visible": true
+      }
+    }
+  },
+  "equivalence": {
+    "expected_event_signature": "da8fda92f14c505f863ee37c63d2b4cf21b509059d0847a5825b42bee8ec84d6",
+    "pointwise_visible_signature_match": true,
+    "coarse_visible_signature_match": true,
+    "visible_row_sets_identical": true
+  },
+  "tradeoff": {
+    "pointwise_retained_rows": 242,
+    "coarse_hot_window_rows": 400,
+    "pointwise_archive_live_files": 3,
+    "coarse_archive_live_files": 1,
+    "pointwise_archive_rows": 358,
+    "coarse_archive_rows": 200,
+    "pointwise_fragmentation_index": 1.5,
+    "coarse_fragmentation_index": 1.0,
+    "claim_pointwise_smaller_local_footprint": true,
+    "claim_coarse_fewer_archive_fragments": true
+  }
+}
